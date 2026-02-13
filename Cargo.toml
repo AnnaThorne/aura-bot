@@ -6,7 +6,7 @@ edition = "2024"
 [dependencies]
 serenity = "0.12"
 tokio = { version = "1.49.0", features = ["macros", "rt-multi-thread"] }
-rand = "0.9.2"
+rand = "0.10.0"
 poise = "0.6.1"
 log = "0.4.29"
 anyhow = "1.0.100"
