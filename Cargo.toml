@@ -7,7 +7,7 @@ edition = "2024"
 serenity = "0.12"
 tokio = { version = "1.49.0", features = ["macros", "rt-multi-thread"] }
 rand = "0.9.2"
-poise = "0.6.1"
+poise = "0.6.2"
 log = "0.4.29"
 anyhow = "1.0.100"
 dashmap = "6.1.0"
